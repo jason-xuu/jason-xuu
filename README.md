@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jason-xuu.github.io">
+  <a href="https://jason-xuu.github.io/wellbench/">
     <img src="assets/banner.jpg" alt="Jason Xu workbench illustration bridging wet-lab microplates and software engineering" width="100%" />
   </a>
 </p>
@@ -11,7 +11,7 @@ M.S. Bioinformatics (Boston University, 2026) | B.S. Computer Science (Universit
 
 I build production full-stack software, browser-local laboratory tools, and biological data pipelines.
 
-[Portfolio](https://jason-xuu.github.io) | [WellBench (Live App)](https://jason-xuu.github.io/wellbench/) | [LinkedIn](https://linkedin.com/in/jsonxuu) | [jasonxu.coding@gmail.com](mailto:jasonxu.coding@gmail.com)
+[WellBench (Live App)](https://jason-xuu.github.io/wellbench/) | [LinkedIn](https://linkedin.com/in/jsonxuu) | [jasonxu.coding@gmail.com](mailto:jasonxu.coding@gmail.com)
 
 ---
 
